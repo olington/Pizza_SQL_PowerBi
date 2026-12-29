@@ -1,7 +1,7 @@
 --Total Revenue:
 SELECT SUM(total_price) AS Total_Revenue FROM pizza_sales
 
---Average Order Value
+--Average Order Value to for AVG
 SELECT (SUM(total_price) / COUNT(DISTINCT order_id)) AS Avg_order_Value FROM pizza_sales
 
 --Total Pizzas Sold
