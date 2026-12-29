@@ -7,7 +7,7 @@ SELECT (SUM(total_price) / COUNT(DISTINCT order_id)) AS Avg_order_Value FROM piz
 --Total Pizzas Sold
 SELECT SUM(quantity) AS Total_pizza_sold FROM pizza_sales
 
---Total Orders
+--Total Orders sold
 SELECT COUNT(DISTINCT order_id) AS Total_Orders FROM pizza_sales
 
 -- Average Pizzas Per Order
